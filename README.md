@@ -11,7 +11,7 @@ El objetivo de este ejercicio es representar un conjunto de grupos musicales uti
 
 Además, se deben **mostrar estos datos organizados en la consola**, usando una estructura que permita representar múltiples grupos de forma eficiente y clara.
 
-## 🛠 Resolución del ejercicio
+##  Resolución del ejercicio
 
 Para resolver el ejercicio:
 
@@ -28,7 +28,7 @@ Para resolver el ejercicio:
 - Iteración con `forEach`
 - Formato y estilo de salida en consola
 
-## 🖥 Resultado esperado
+##  Resultado esperado
 
 Al ejecutar el proyecto y abrir la consola del navegador, verás un listado ordenado de grupos musicales con sus datos mostrados de forma clara.
 
